@@ -1,0 +1,51 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter / Colab Checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Raw & Processed Datasets (NEVER commit large datasets to Git!)
+data/raw/*
+data/processed/*
+data/own_band/*
+!data/README.md
+*.mat
+*.h5
+*.hdf5
+*.parquet
+*.npy
+*.npz
+*.zip
+*.tar.gz
+
+# Model Checkpoints (track small final artifacts intentionally if needed)
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+*.keras
+
+# KiCad Backups & Temporary Files
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+*.lck
+fp-info-cache
+*.kicad_prl
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

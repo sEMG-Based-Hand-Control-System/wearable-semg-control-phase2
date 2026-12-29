@@ -1,0 +1,39 @@
+# Normalize line endings across Windows, Linux, and Colab
+* text=auto
+
+# KiCad 10+ schematics, layouts & project files (prevent CRLF diff noise)
+*.kicad_pcb text eol=lf
+*.kicad_sch text eol=lf
+*.kicad_pro text eol=lf
+*.kicad_prl text eol=lf
+*.net       text eol=lf
+*.sym       text eol=lf
+*.kicad_mod text eol=lf
+
+# Jupyter / Colab notebooks & Python sources
+*.ipynb     text eol=lf
+*.py        text eol=lf
+*.md        text eol=lf
+*.csv       text eol=lf
+*.json      text eol=lf
+
+# Fabrication Gerbers, drills & binary assets
+*.gbr       binary
+*.gtl       binary
+*.gbl       binary
+*.gts       binary
+*.gbs       binary
+*.gtp       binary
+*.gbp       binary
+*.gto       binary
+*.gbo       binary
+*.gm1       binary
+*.drl       binary
+*.gbrjob    binary
+*.stl       binary
+*.pdsprj    binary
+*.pdf       binary
+*.docx      binary
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
